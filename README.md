@@ -48,7 +48,6 @@ Automated labels are only useful if they are correct, so the output was checked 
 
 **Version 2** added *Appearance and colour*, *Quality and build*, *Ingredients and ethics* and *Customer service*, tightened the definitions, and added a rule that generic praise ("love it") gets no aspect.
 
-Version 2 spot check: *Ease of use* X of 15 correct, *Customer service* X of 15 correct.
 
 **Limitations:** a 3B parameter model still over-tags some aspects. Next steps are a hand labelled evaluation set with precision and recall per aspect, and a comparison with larger models.
 
